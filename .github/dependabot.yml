@@ -3,8 +3,8 @@ version: 2
 updates:
 
 - package-ecosystem: "github-actions"
-  open-pull-requests-limit: 5
-  directory: "/.github"
+  open-pull-requests-limit: 10
+  directory: "/"
   schedule:
     interval: "monthly"
   cooldown:
@@ -12,7 +12,7 @@ updates:
   target-branch: "main"
 
 - package-ecosystem: "npm"
-  open-pull-requests-limit: 10
+  open-pull-requests-limit: 30
   directory: "/"
   schedule:
     interval: "monthly"
