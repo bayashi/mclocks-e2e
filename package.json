@@ -9,7 +9,7 @@
     "test:headless": "node run.mjs --headless"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "repository": {
     "type": "git",
@@ -30,25 +30,31 @@
       "esbuild"
     ],
     "overrides": {
-      "minimatch@^10": "10.2.3",
-      "minimatch@9.0.5": "9.0.7",
+      "minimatch@^10": "11.0.26",
+      "minimatch@9.0.5": "11.0.26",
+      "glob": "14.0.9",
       "yauzl": "3.2.1",
-      "serialize-javascript": "7.0.5",
+      "serialize-javascript": "7.1.6",
       "picomatch@4.0.3": "4.0.4",
       "picomatch@2.3.1": "2.3.2",
-      "brace-expansion@1.1.12": "1.1.18",
-      "brace-expansion@2.0.2": "2.1.4",
-      "brace-expansion@5.0.4": "5.0.9",
+      "brace-expansion@1.1.12": "1.1.22",
+      "brace-expansion@2.0.2": "2.1.8",
+      "brace-expansion@5.0.4": "5.0.13",
       "@humanfs/node": "0.16.8",
-      "basic-ftp": "5.3.1",
+      "basic-ftp": "6.2.8",
       "diff": "8.0.3",
       "fast-xml-parser": "5.12.2",
       "fast-xml-builder": "1.1.7",
       "lodash": "4.18.1",
       "ip-address": "10.7.8",
-      "undici": "6.28.0",
-      "ws": "8.21.0",
-      "js-yaml": "4.3.1"
+      "undici": "6.29.2",
+      "ws": "8.23.4",
+      "js-yaml": "4.3.3",
+      "semver": "7.8.6",
+      "parse5": "8.1.1",
+      "parse5-parser-stream": "8.1.1",
+      "parse5-htmlparser2-tree-adapter": "8.0.2",
+      "@puppeteer/browsers": "3.3.3"
     }
   }
 }
